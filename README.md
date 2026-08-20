@@ -49,7 +49,7 @@ Certifications (Credly): https://www.credly.com/users/ricardo-zuriel-nuno-vazque
 - **cashless-nfc** — full-stack offline-first NFC payments demo: FastAPI + SQLite/Postgres,
   dockerized, with an Android/Kotlin terminal.
 - **cursor-panorama** — a VS Code / Cursor extension: a kanban board webview over a Markdown file.
-- **mesh-tools** — Shell tooling for coordinating AI agent workflows. MIT, CI, tests — released.
+- **mesh-tools** — Shell tooling for coordinating AI agent workflows. CI, tests — released.
 - **proxmox-multisite-architecture** — a multi-site Proxmox reference architecture with defensible
   decisions and operational patterns.
 
