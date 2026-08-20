@@ -1,4 +1,4 @@
-# Zuriel Vazquez
+# Zuriel Vázquez
 
 **AI Builder / AI-augmented Infrastructure Engineer** — Mexico City, available remote (LATAM/US hours).
 
@@ -9,7 +9,7 @@ into a governed system with real IPC, adversarial review, and fail-closed guardr
 **Open to:** AI Builder / AI engineering roles · AI-augmented DevOps & observability · building
 agentic tools, RAG, and MCP servers.
 
-LinkedIn: https://www.linkedin.com/in/ricardo-zuriel-nuño-vazquez-a7362a324 ·
+LinkedIn: https://www.linkedin.com/in/ricardo-zuriel-nuno-vazquez-a7362a324 ·
 Email: r.zuriel.nuno@proton.me ·
 Certifications (Credly): https://www.credly.com/users/ricardo-zuriel-nuno-vazquez.d3ffdbc1/badges
 
